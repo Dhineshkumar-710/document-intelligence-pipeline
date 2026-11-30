@@ -1,0 +1,5 @@
+streamlit>=1.67
+pandas>=2.0
+# Live mode (optional): add your OCR + vision-LLM backend
+# openai>=1.0
+# pytesseract>=0.3
